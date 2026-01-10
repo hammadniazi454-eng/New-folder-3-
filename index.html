@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Muslim Goods Transport - Reliable Logistics Solutions</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1A5F7A;
+            --secondary-color: #57C5B6;
+            --accent-color: #002B5B;
+            --light-color: #F8F9FA;
+            --dark-color: #2C3333;
+            --gradient-primary: linear-gradient(135deg, #1A5F7A, #002B5B);
+            --gradient-secondary: linear-gradient(135deg, #57C5B6, #3da89c);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-size: 16px;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--accent-color);
+            line-height: 1.3;
+        }
+
+        /* ===== NAVBAR - COMPLETELY FIXED FOR MOBILE ===== */
+        .navbar {
+            background: var(--accent-color);
+            padding: 10px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1030;
+        }
+
+        .navbar.scrolled {
+            padding: 8px 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            position: relative;
+            min-height: 60px;
+        }
+
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            color: white !important;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 0;
+            white-space: nowrap;
+            overflow: visible;
+            text-overflow: ellipsis;
+            flex-shrink: 1;
+            max-width: 60%;
+        }
+
+        .navbar-brand .logo-text {
+            background: var(--gradient-secondary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            font-size: 1.1rem;
+            display: inline-block;
+            white-space: normal;
+            word-break: break-word;
+            line-height: 1.2;
+        }
+
+        .navbar-brand .logo-part {
+            color: var(--secondary-color);
+            font-weight: 900;
+        }
+
+        .navbar-toggler {
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 6px 10px;
+            font-size: 1.2rem;
+            color: white;
+            background: transparent;
+            order: 2;
+            flex-shrink: 0;
+            margin-left: auto;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+            outline: none;
+        }
+
+        .navbar-toggler .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        .navbar-collapse {
+            background: var(--accent-color);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            margin: 0 5px;
+            transition: all 0.3s;
+            position: relative;
+            padding: 8px 12px !important;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--secondary-color) !important;
+            background: rgba(87, 197, 182, 0.1);
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 991.98px) {
+            .navbar-brand {
+                max-width: 70%;
+                white-space: normal;
+                line-height: 1.2;
+            }
+
+            .navbar-brand .logo-text {
+                font-size: 0.9rem;
+            }
+
+            .navbar-toggler {
+                margin-left: 15px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .navbar-brand {
+                max-width: 65%;
+            }
+
+            .navbar-brand .logo-text {
+                font-size: 0.85rem;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                max-width: 60%;
+            }
+
+            .navbar-brand .logo-text {
+                font-size: 0.8rem;
+            }
+
+            .navbar-toggler {
+                padding: 5px 8px;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .navbar-brand {
+                max-width: 55%;
+            }
+
+            .navbar-brand .logo-text {
+                font-size: 0.75rem;
+            }
+
+            .navbar-brand i {
+                font-size: 0.9rem;
+            }
+        }
+
+        /* ===== HERO SECTION - WITH STATS ===== */
+        .hero-section {
+            background: linear-gradient(rgba(0, 43, 91, 0.9), rgba(0, 43, 91, 0.95)), url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 60px;
+        }
+
+        .hero-section h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .hero-section p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        /* Hero Stats */
+        .hero-stats {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-family: 'Montserrat', sans-serif;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn-primary {
+            background: var(--gradient-primary);
+            border: none;
+            padding: 12px 30px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(26, 95, 122, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(26, 95, 122, 0.4);
+        }
+
+        .btn-secondary {
+            background: var(--gradient-secondary);
+            border: none;
+            padding: 12px 30px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(87, 197, 182, 0.3);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(87, 197, 182, 0.4);
+        }
+
+        /* ===== SECTION TITLES ===== */
+        .section-title {
+            position: relative;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            max-width: 700px;
+            margin: 25px auto 0;
+            font-size: 1rem;
+            color: #666;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 80px 0;
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, rgba(26, 95, 122, 0.05) 0%, rgba(87, 197, 182, 0.05) 100%);
+            border-radius: 50%;
+            transform: translate(150px, -150px);
+        }
+
+        .about-section::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, rgba(87, 197, 182, 0.05) 0%, rgba(26, 95, 122, 0.05) 100%);
+            border-radius: 50%;
+            transform: translate(-100px, 100px);
+        }
+
+        /* About Image Container */
+        .about-image-container {
+            position: relative;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-image-container img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gradient-primary);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            min-width: 120px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+        }
+
+        .image-badge i {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .image-badge span {
+            display: block;
+            font-weight: 700;
+            font-size: 1.3rem;
+            line-height: 1.2;
+        }
+
+        .image-badge small {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        /* Stats Overlay */
+        .stats-overlay {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            gap: 15px;
+            z-index: 2;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            min-width: 120px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-item i {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+
+        .stat-item h4 {
+            margin: 0;
+            font-weight: 800;
+            color: var(--dark-color);
+            font-size: 1.5rem;
+        }
+
+        .stat-item small {
+            color: #666;
+            font-size: 0.85rem;
+            display: block;
+        }
+
+        /* Achievement Highlight */
+        .achievement-highlight {
+            background: linear-gradient(135deg, rgba(87, 197, 182, 0.1), rgba(26, 95, 122, 0.1));
+            border-left: 4px solid var(--secondary-color);
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .achievement-icon {
+            background: var(--gradient-secondary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        /* ===== STATS SECTION ===== */
+        .stats-section {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 70px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .stats-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            opacity: 0.1;
+            z-index: 1;
+        }
+
+        .stats-section .stat-item {
+            text-align: center;
+            padding: 20px 15px;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stats-section .stat-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .stats-section .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .stats-section .stat-text {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services-section {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+
+        .service-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+            transition: all 0.4s ease;
+            background: white;
+            height: 100%;
+            border: 1px solid rgba(26, 95, 122, 0.1);
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-primary);
+            z-index: 1;
+        }
+
+        .service-content {
+            padding: 30px 25px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .service-icon {
+            background: var(--gradient-secondary);
+            color: white;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            box-shadow: 0 8px 20px rgba(87, 197, 182, 0.3);
+        }
+
+        .service-card h4 {
+            color: var(--accent-color);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: 700;
+            min-height: 60px;
+        }
+
+        .service-card p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 25px;
+        }
+
+        .feature-list li {
+            margin-bottom: 12px;
+            padding-left: 30px;
+            position: relative;
+            color: #444;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+
+        .feature-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-service-details {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 25px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(26, 95, 122, 0.2);
+            border: none;
+            margin-top: auto;
+            width: 100%;
+            font-size: 0.95rem;
+        }
+
+        .btn-service-details:hover {
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(26, 95, 122, 0.3);
+            text-decoration: none;
+        }
+
+        /* ===== GSK SECTION ===== */
+        .gsk-section {
+            padding: 80px 0;
+            background: var(--light-color);
+        }
+
+        .gsk-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .gsk-highlight {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .client-logo-container {
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .client-logo {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 140px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            flex-direction: column;
+        }
+
+        .client-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .client-logo i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .client-logo h5 {
+            margin: 0;
+            color: var(--accent-color);
+            font-size: 1.1rem;
+        }
+
+        .client-logo small {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .quote-form {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            height: 100%;
+        }
+
+        .form-control,
+        .form-select {
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(26, 95, 122, 0.1);
+        }
+
+        .contact-card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(87, 197, 182, 0.2);
+        }
+
+        /* ===== MAP SECTION ===== */
+        .map-section {
+            padding: 0;
+            margin: 0;
+            position: relative;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            z-index: 100;
+            max-width: 400px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .map-overlay h5 {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .map-overlay h5 i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+
+        .map-overlay p {
+            margin-bottom: 10px;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .map-overlay .btn {
+            padding: 10px 20px;
+            font-weight: 600;
+            border-radius: 6px;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer h5 {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+            padding: 5px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 10px;
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin-right: 10px;
+            color: white;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* ===== TRUCK ANIMATION ===== */
+        .truck-animation {
+            position: relative;
+            height: 80px;
+            overflow: hidden;
+            margin: 30px 0 0;
+        }
+
+        .truck {
+            position: absolute;
+            width: 100px;
+            animation: moveTruck 20s linear infinite;
+        }
+
+        @keyframes moveTruck {
+            0% {
+                left: -100px;
+            }
+
+            100% {
+                left: 100%;
+            }
+        }
+
+        /* ===== SCROLL TO TOP ===== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(87, 197, 182, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .scroll-top.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 8px 20px rgba(87, 197, 182, 0.6);
+        }
+
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 991.98px) {
+            .hero-section {
+                padding: 130px 0 80px;
+            }
+
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+
+            .map-overlay {
+                position: relative;
+                top: 0;
+                left: 0;
+                right: 0;
+                max-width: 100%;
+                margin: 0 15px 20px;
+                padding: 20px;
+            }
+
+            .map-container {
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .hero-section {
+                padding: 120px 0 60px;
+            }
+
+            .hero-section h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .about-image-container img {
+                height: 300px;
+            }
+
+            .stat-item {
+                min-width: 100px;
+                padding: 12px;
+            }
+
+            .service-content {
+                padding: 25px 20px;
+            }
+
+            .contact-card {
+                margin-top: 30px;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .hero-section h1 {
+                font-size: 1.6rem;
+            }
+
+            .hero-section p {
+                font-size: 1rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .stats-overlay {
+                position: relative;
+                bottom: 0;
+                left: 0;
+                margin-top: 20px;
+                justify-content: center;
+            }
+
+            .stat-item {
+                flex: 1;
+                min-width: 45%;
+                justify-content: center;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                padding: 10px 20px;
+                font-size: 0.95rem;
+            }
+
+            .scroll-top {
+                bottom: 20px;
+                right: 20px;
+                width: 45px;
+                height: 45px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Navigation - FIXED -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-truck-moving"></i>
+                <span class="logo-text">AL-<span class="logo-part">MUSLIM</span> TRANSPORT</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gsk">GSK Deliveries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Stats -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div data-aos="fade-up" data-aos-duration="800">
+                <h1 class="mb-4">Reliable Goods Transport Across Pakistan</h1>
+                <p class="mb-4">Al-Muslim Goods Transport provides safe, efficient, and timely logistics solutions with
+                    over 15 years of industry experience. We specialize in GSK product deliveries and nationwide cargo
+                    transportation.</p>
+                <div class="mt-4 d-flex flex-column flex-md-row justify-content-center gap-3">
+                    <a href="#contact" class="btn btn-primary btn-lg">Get Free Quote</a>
+                    <a href="#services" class="btn btn-secondary btn-lg">Our Services</a>
+                </div>
+            </div>
+
+            <!-- Hero Stats -->
+            <div class="hero-stats mt-5" data-aos="fade-up" data-aos-delay="200">
+                <div class="row">
+                    <div class="col-6 col-md-3">
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="500">0</div>
+                            <div class="stat-label">Clients Served</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="200">0</div>
+                            <div class="stat-label">Vehicles</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="100">0</div>
+                            <div class="stat-label">Cities Covered</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Truck Animation -->
+        <div class="truck-animation">
+            <div class="truck">
+                <i class="fas fa-truck fa-3x" style="color: var(--secondary-color);"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-title mb-5" data-aos="fade-up">
+                <h2>About <span class="text-primary">Al-Muslim</span> Transport</h2>
+                <p>Pioneering Logistics Excellence Since 2008</p>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <div class="about-image-container">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Al-Muslim Transport Fleet">
+                        <div class="image-badge">
+                            <i class="fas fa-trophy"></i>
+                            <span>15+ Years</span>
+                            <small>Trusted Service</small>
+                        </div>
+
+                        <!-- Stats Overlay -->
+                        <div class="stats-overlay">
+                            <div class="stat-item">
+                                <i class="fas fa-map-marked-alt text-primary"></i>
+                                <div>
+                                    <h4 class="mb-0">100+</h4>
+                                    <small>Cities Covered</small>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-truck text-success"></i>
+                                <div>
+                                    <h4 class="mb-0">200+</h4>
+                                    <small>Modern Vehicles</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+                    <h3 class="mb-4">Your Trusted Logistics Partner in Pakistan</h3>
+                    <p class="lead text-dark mb-4">
+                        <strong>Al-Muslim Goods Transport</strong> stands as a beacon of reliability and excellence
+                        in Pakistan's logistics industry. Founded with a vision to transform transportation
+                        standards, we've grown into one of the nation's most trusted logistics providers.
+                    </p>
+
+                    <div class="achievement-highlight mb-4">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h5 class="mb-1">GSK Certified Partner</h5>
+                            <p class="mb-0">Authorized logistics provider for GlaxoSmithKline since 2010</p>
+                        </div>
+                    </div>
+
+                    <p class="mb-4">We combine state-of-the-art technology with seasoned expertise to deliver
+                        unparalleled logistics solutions. Our commitment to timely delivery, cargo safety, and
+                        customer satisfaction has earned us the trust of hundreds of businesses across Pakistan.</p>
+
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-shield-alt fa-2x text-primary me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Safety First</h6>
+                                    <small>Highest Safety Standards</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-clock fa-2x text-success me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Timely Delivery</h6>
+                                    <small>99% On-time Delivery</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-handshake fa-2x text-warning me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Integrity</h6>
+                                    <small>Trust & Reliability</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-users fa-2x text-info me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Customer Focus</h6>
+                                    <small>24/7 Support</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-text">Years Experience</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-text">Clients Served</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-text">Vehicles</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-text">Cities Covered</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Transportation Services</h2>
+                <p>We provide comprehensive logistics solutions tailored to meet your specific needs. From small parcels
+                    to full truckloads, our services ensure safe, timely, and cost-effective delivery.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-boxes"></i>
+                            </div>
+                            <h4>General Cargo Transport</h4>
+                            <p>We handle all types of general cargo with care and efficiency. Our fleet includes
+                                vehicles of various sizes to accommodate shipments of any volume.</p>
+                            <ul class="feature-list">
+                                <li>Dry goods transportation</li>
+                                <li>Secure packaging</li>
+                                <li>Timely delivery</li>
+                                <li>Insurance coverage</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-prescription-bottle"></i>
+                            </div>
+                            <h4>Pharmaceutical Logistics</h4>
+                            <p>Specialized transportation for pharmaceutical products with temperature-controlled
+                                vehicles and adherence to strict safety protocols.</p>
+                            <ul class="feature-list">
+                                <li>Temperature monitoring</li>
+                                <li>Compliance with regulations</li>
+                                <li>Secure handling</li>
+                                <li>Real-time tracking</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-truck-loading"></i>
+                            </div>
+                            <h4>Full Truck Load (FTL)</h4>
+                            <p>Dedicated truck service for large shipments that require exclusive use of a vehicle from
+                                origin to destination.</p>
+                            <ul class="feature-list">
+                                <li>Direct routes</li>
+                                <li>Faster transit times</li>
+                                <li>Cost-effective for large volumes</li>
+                                <li>Dedicated vehicles</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <h4>Part Load Services</h4>
+                            <p>Cost-effective solution for shipments that don't require a full truck. We consolidate
+                                multiple shipments for efficiency.</p>
+                            <ul class="feature-list">
+                                <li>Shared truck space</li>
+                                <li>Reduced costs</li>
+                                <li>Regular schedules</li>
+                                <li>Wide coverage</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <h4>Warehousing & Distribution</h4>
+                            <p>Secure storage facilities and efficient distribution services to manage your inventory
+                                and streamline your supply chain.</p>
+                            <ul class="feature-list">
+                                <li>Secure storage</li>
+                                <li>Inventory management</li>
+                                <li>Just-in-time delivery</li>
+                                <li>Climate control</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h4>Express Delivery</h4>
+                            <p>Priority transportation service for time-sensitive shipments that need to reach their
+                                destination as quickly as possible.</p>
+                            <ul class="feature-list">
+                                <li>Expedited service</li>
+                                <li>Priority handling</li>
+                                <li>Guaranteed timelines</li>
+                                <li>24/7 operations</li>
+                            </ul>
+                            <a href="#contact" class="btn-service-details">
+                                <span>Learn More</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GSK Section -->
+    <section id="gsk" class="gsk-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>GSK Product Deliveries</h2>
+                <p>As an authorized logistics partner for GlaxoSmithKline, we maintain the highest standards of safety,
+                    reliability, and compliance in pharmaceutical transportation.</p>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-5 mb-lg-0" data-aos="fade-right" data-aos-delay="100">
+                    <div class="gsk-content">
+                        <h3 class="mb-4">Authorized Logistics Partner for GSK Pakistan</h3>
+                        <p>Al-Muslim Goods Transport is proud to be an authorized logistics partner for
+                            <strong>GlaxoSmithKline (GSK)</strong> in Pakistan. We have been handling GSK product
+                            deliveries since 2010 with an impeccable track record of safety, reliability, and
+                            compliance.
+                        </p>
+
+                        <div class="gsk-highlight">
+                            <h5 class="text-primary">Our Specialized GSK Services</h5>
+                            <ul class="feature-list">
+                                <li>Temperature-controlled transportation for pharmaceutical products</li>
+                                <li>Secure handling of sensitive healthcare products</li>
+                                <li>Compliance with GSK's global quality standards</li>
+                                <li>Real-time tracking and reporting</li>
+                                <li>Dedicated fleet for GSK deliveries</li>
+                                <li>Trained personnel for pharmaceutical handling</li>
+                            </ul>
+                        </div>
+
+                        <p>We understand the critical importance of maintaining product integrity throughout the supply
+                            chain, especially for healthcare products. Our team is trained in Good Distribution
+                            Practices (GDP) to ensure that all GSK products reach their destination in perfect
+                            condition.</p>
+                        <p>Our temperature-controlled vehicles maintain precise climate conditions required for
+                            pharmaceutical products, and our tracking systems provide real-time visibility throughout
+                            the transportation process.</p>
+                    </div>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
+                    <div class="client-logo-container">
+                        <div class="row">
+                            <div class="col-6 mb-4" data-aos="zoom-in" data-aos-delay="300">
+                                <div class="client-logo">
+                                    <i class="fas fa-hospital-alt"></i>
+                                    <h5>GSK</h5>
+                                    <small>GlaxoSmithKline</small>
+                                </div>
+                            </div>
+                            <div class="col-6 mb-4" data-aos="zoom-in" data-aos-delay="400">
+                                <div class="client-logo">
+                                    <i class="fas fa-pills"></i>
+                                    <h5>Panadol</h5>
+                                    <small>Healthcare Products</small>
+                                </div>
+                            </div>
+                            <div class="col-6 mb-4" data-aos="zoom-in" data-aos-delay="500">
+                                <div class="client-logo">
+                                    <i class="fas fa-tooth"></i>
+                                    <h5>Sensodyne</h5>
+                                    <small>Dental Care</small>
+                                </div>
+                            </div>
+                            <div class="col-6 mb-4" data-aos="zoom-in" data-aos-delay="600">
+                                <div class="client-logo">
+                                    <i class="fas fa-heartbeat"></i>
+                                    <h5>Horlicks</h5>
+                                    <small>Nutrition</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Get In Touch</h2>
+                <p>Contact us today for a free quote or to learn more about our transportation services. Our team is
+                    ready to assist you with your logistics needs.</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mb-5 mb-lg-0" data-aos="fade-right" data-aos-delay="100">
+                    <div class="quote-form">
+                        <h3 class="mb-4">Request a Free Quote</h3>
+                        <form id="quoteForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Company Name">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <select class="form-select" required>
+                                        <option value="">Select Service</option>
+                                        <option value="general">General Cargo</option>
+                                        <option value="pharma">Pharmaceutical</option>
+                                        <option value="ftl">Full Truck Load</option>
+                                        <option value="part">Part Load</option>
+                                        <option value="gsk">GSK Deliveries</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Shipment Weight (approx.)">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="From (City)" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="To (City)" required>
+                                </div>
+                            </div>
+                            <textarea class="form-control" rows="4" placeholder="Additional Details"></textarea>
+                            <button type="submit" class="btn btn-primary w-100 mt-3 py-3">Submit Request</button>
+                        </form>
+                        <div id="successMessage" class="alert alert-success mt-3" role="alert" style="display: none;">
+                            <i class="fas fa-check-circle me-2"></i> Thank you for your request! We will contact you
+                            within 24 hours.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="200">
+                    <div class="contact-card">
+                        <h3 class="mb-4">Contact Information</h3>
+
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h5>Head Office</h5>
+                            <p>Gate No 5 Hawksbay Truck Stand, 1 Mauripur Rd, Mauripur, Karachi, Pakistan</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h5>Phone Numbers</h5>
+                            <p>+92 325 8635111 (24/7 Support)</p>
+                            <p>+92 348 8955111 (24/7 Support)</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h5>Operating Hours</h5>
+                            <p>24/7 Operations</p>
+                            <p>365 Days a Year</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-container">
+            <div class="map-overlay" data-aos="fade-down" data-aos-delay="100">
+                <h5><i class="fas fa-map-marker-alt text-danger me-2"></i> Al-Muslim Goods Transport</h5>
+                <p><strong>Address:</strong> Gate No 5 Hawksbay Truck Stand, Karachi</p>
+                <p><strong>Phone:</strong> +92 325 8635111</p>
+                <button class="btn btn-sm btn-primary mt-2" onclick="getDirections()">
+                    <i class="fas fa-directions me-1"></i> Get Directions
+                </button>
+            </div>
+            <iframe src="https://maps.google.com/maps?q=24.868686,66.9537245&z=15&output=embed" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Al Muslim Goods Transport Location"
+                style="border:0;">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <h5><i class="fas fa-truck-moving me-2"></i> Al-Muslim Goods Transport</h5>
+                    <p>Your trusted partner for reliable logistics and transportation solutions across Pakistan.
+                        Specialists in GSK product deliveries with 15+ years of industry experience.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Us</a>
+                        <a href="#services">Our Services</a>
+                        <a href="#gsk">GSK Deliveries</a>
+                        <a href="#contact">Contact Us</a>
+                        <a href="#contact">Get Quote</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <h5>Our Services</h5>
+                    <div class="footer-links">
+                        <a href="#services">General Cargo Transport</a>
+                        <a href="#services">Pharmaceutical Logistics</a>
+                        <a href="#services">Full Truck Load (FTL)</a>
+                        <a href="#services">Part Load Services</a>
+                        <a href="#services">Warehousing & Distribution</a>
+                        <a href="#gsk">GSK Product Deliveries</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="copyright">
+                        &copy; 2023 Al-Muslim Goods Transport. All rights reserved. | Designed & Developed by:
+                        <strong>Hammad Niazi</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function () {
+            // Animate stats counter
+            animateStats();
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Form submission
+            const quoteForm = document.getElementById('quoteForm');
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+
+                    // Show success message
+                    const successMessage = document.getElementById('successMessage');
+                    if (successMessage) {
+                        successMessage.style.display = 'block';
+                    }
+
+                    // Reset form
+                    this.reset();
+
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        if (successMessage) {
+                            successMessage.style.display = 'none';
+                        }
+                    }, 5000);
+                });
+            }
+
+            // Navbar scroll effect
+            window.addEventListener('scroll', function () {
+                const navbar = document.querySelector('.navbar');
+                if (navbar) {
+                    if (window.scrollY > 100) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                }
+
+                // Update active nav link on scroll
+                const sections = document.querySelectorAll('section');
+                const navLinks = document.querySelectorAll('.nav-link');
+
+                let current = '';
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (window.scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+
+                // Scroll to top button
+                const scrollTop = document.querySelector('.scroll-top');
+                if (scrollTop) {
+                    if (window.scrollY > 300) {
+                        scrollTop.classList.add('active');
+                    } else {
+                        scrollTop.classList.remove('active');
+                    }
+                }
+            });
+
+            // Scroll to top button functionality
+            const scrollTopBtn = document.querySelector('.scroll-top');
+            if (scrollTopBtn) {
+                scrollTopBtn.addEventListener('click', function () {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+
+        // Animate stats counter
+        function animateStats() {
+            const statElements = document.querySelectorAll('.stat-number');
+
+            const options = {
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const stat = entry.target;
+                        const target = parseInt(stat.getAttribute('data-count'));
+                        const increment = target / 50;
+                        let current = 0;
+
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current > target) {
+                                stat.textContent = target + '+';
+                                clearInterval(timer);
+                            } else {
+                                stat.textContent = Math.floor(current);
+                            }
+                        }, 30);
+
+                        observer.unobserve(stat);
+                    }
+                });
+            }, options);
+
+            statElements.forEach(stat => {
+                observer.observe(stat);
+            });
+        }
+
+        // Get directions function
+        function getDirections() {
+            const destination = "24.868686,66.9537245";
+            const url = `https://www.google.com/maps/dir/?api=1&destination=${destination}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+
+</html>
